@@ -8,7 +8,7 @@ A modern and responsive Theme Clock application built using HTML, CSS, and JavaS
 * Current date display
 * Light and Dark mode toggle
 * User-friendly interface
-
+  
 ## 🛠️ Technologies Used
 
 * HTML5
